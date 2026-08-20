@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxloyalfans.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/loyalfans-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/loyalfans-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/loyalfans-clone/#included)
 
 **MXLoyalFans** is a production-ready, white-label Loyalfans clone: a complete creator-economy platform with subscriptions, tips, PPV, and admin console — delivered with **100% source code ownership** in **6 working days**.
 
@@ -80,10 +80,10 @@ Custom creator platforms run $80k–$400k and 5–10 months. A proven white-labe
 ## 📚 Resources
 
 - 📖 [Loyalfans Clone — Full Solution Page](https://miracuves.com/loyalfans-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Creator App Cost in 2026?](https://miracuves.com/loyalfans-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Loyalfans Clone Script in 2026](https://miracuves.com/loyalfans-clone/blog/) features, pricing & launch guide
-- 🧠 [Creator Economics: Subscriptions vs Tips vs PPV](https://miracuves.com/loyalfans-clone/blog/) LTV by monetization mix
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/loyalfans-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Creator App Cost in 2026?](https://miracuves.com/loyalfans-clone#features) pricing breakdown & what's included
+- 📝 [Best Loyalfans Clone Script in 2026](https://miracuves.com/loyalfans-clone#features) features, pricing & launch guide
+- 🧠 [Creator Economics: Subscriptions vs Tips vs PPV](https://miracuves.com/loyalfans-clone#features) LTV by monetization mix
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/loyalfans-clone#faq) every claim we make, verified
 
 ## 🏢 About Miracuves
 
